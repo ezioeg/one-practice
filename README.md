@@ -1,4 +1,5 @@
-## 🛠️ One Practic  
+# 🛠️ One Practice
+
 Practice project developed with React Native CLI, focused on implementing a basic app structure with navigation, reusable components, and CRUD operations for products. The app connects to a custom Nest.js API, which is available in the same GitHub repository under the name `graphrestapi-nest`.
 
 ### Features  
